@@ -1,7 +1,7 @@
 {
   "pingtai": [
     {
-      "address": "jsoncctv.txt",
+      "address": "josncctv.txt",
       "xinimg": "http://tb.91kds.cn/tb/cctv.png",
       "Number": "96",
       "title": "央视频道"
