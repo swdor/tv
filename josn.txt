@@ -1,0 +1,16 @@
+{
+  "pingtai": [
+    {
+      "address": "jsoncctv.txt",
+      "xinimg": "http://tb.91kds.cn/tb/cctv.png",
+      "Number": "96",
+      "title": "央视频道"
+    },
+    {
+      "address": "jsondifang.txt",
+      "xinimg": "http://tb.91kds.cn/tb/cctv.png",
+      "Number": "86",
+      "title": "地方频道"
+    }
+  ]
+}
