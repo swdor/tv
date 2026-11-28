@@ -1,14 +1,189 @@
 {
   "zhubo": [
     {
-      "address": "http://149.88.74.169:89/cctv/cntv.php?id=1",
-      "img": "http://tb.91kds.cn/tb/cctv.png",
+      "address": "http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth\u003dtestpub",
+      "img": "https://www.xn--rgv465a.top/tvlogo/风云音乐.png",
+      "title": "风云音乐"
+    },
+    {
+      "address": "http://116.228.170.214:9003/hls/1/index.m3u8",
+      "img": "http://wapx.cmvideo.cn:8080/publish/poms/image/2201/057/821/202204010054_1626677671392_H32_1080.webp",
       "title": "CCTV1"
     },
     {
-      "address": "http://149.88.74.169:89/cctv/cntv.php?id=122",
-      "img": "http://tb.91kds.cn/tb/cctv.png",
-      "title": "钱江都市"
+      "address": "http://116.228.170.214:9003/hls/2/index.m3u8",
+      "img": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/346/945/202205311432_1626678578843_H32_1080.webp",
+      "title": "CCTV2"
+    },
+    {
+      "address": "http://116.228.170.214:9003/hls/3/index.m3u8",
+      "img": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/212/864/202204010055_1626679244629_H32_1080.webp",
+      "title": "CCTV3"
+    },
+    {
+      "address": "http://116.228.170.214:9003/hls/4/index.m3u8",
+      "img": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/346/947/202204010054_1626679413842_H32_1080.webp",
+      "title": "CCTV4"
+    },
+    {
+      "address": "http://116.228.170.214:9003/hls/5/index.m3u8",
+      "img": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/516/171/202204010048_1626679603804_H32_1080.webp",
+      "title": "CCTV5"
+    },
+    {
+      "address": "http://116.228.170.214:9003/hls/6/index.m3u8",
+      "img": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/516/288/202204010048_1626679712843_H32_1080.webp",
+      "title": "CCTV5+"
+    },
+    {
+      "address": "http://116.228.170.214:9003/hls/7/index.m3u8",
+      "img": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/212/872/202204010054_1626679914432_H32_1080.webp",
+      "title": "CCTV6"
+    },
+    {
+      "address": "http://116.228.170.214:9003/hls/8/index.m3u8",
+      "img": "http://wapx.cmvideo.cn:8080/publish/poms/image/5501/083/622/202204010054_1626680119210_H32_1080.webp",
+      "title": "CCTV7"
+    },
+    {
+      "address": "http://116.228.170.214:9003/hls/9/index.m3u8",
+      "img": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/212/868/202204010049_1626677150014_H32_1080.webp",
+      "title": "CCTV8"
+    },
+    {
+      "address": "http://116.228.170.214:9003/hls/10/index.m3u8",
+      "img": "http://wapx.cmvideo.cn:8080/publish/poms/image/5501/083/624/202204010054_1626677545059_H32_1080.webp",
+      "title": "CCTV9"
+    },
+    {
+      "address": "http://116.228.170.214:9003/hls/11/index.m3u8",
+      "img": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/212/874/202204010054_1626677767922_H32_1080.webp",
+      "title": "CCTV10"
+    },
+    {
+      "address": "http://116.228.170.214:9003/hls/12/index.m3u8",
+      "img": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/988/610/202204010054_1626677922732_H32_1080.webp",
+      "title": "CCTV11"
+    },
+    {
+      "address": "http://116.228.170.214:9003/hls/13/index.m3u8",
+      "img": "http://wapx.cmvideo.cn:8080/publish/poms/image/5501/083/627/202204010053_1626678108629_H32_1080.webp",
+      "title": "CCTV12"
+    },
+    {
+      "address": "http://116.228.170.214:9003/hls/14/index.m3u8",
+      "img": "http://wapx.cmvideo.cn:8080/publish/poms/image/2202/208/864/202204010051_2202208864_H32_1080.webp",
+      "title": "CCTV13"
+    },
+    {
+      "address": "http://116.228.170.214:9003/hls/15/index.m3u8",
+      "img": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/212/875/202204010054_1626678147073_H32_1080.webp",
+      "title": "CCTV14"
+    },
+    {
+      "address": "http://116.228.170.214:9003/hls/16/index.m3u8",
+      "img": "http://wapx.cmvideo.cn:8080/publish/poms/image/5501/083/628/202204010054_1626678245130_H32_1080.webp",
+      "title": "CCTV15"
+    },
+    {
+      "address": "http://116.228.170.214:9003/hls/61/index.m3u8",
+      "img": "http://wapx.cmvideo.cn:8080/publish/poms/image/5501/083/631/202204010052_1626678428060_H32_1080.webp",
+      "title": "CCTV17"
+    },
+    {
+      "address": "http://112.64.108.59:7788/631780532#.m3u8",
+      "img": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/346/945/202205311432_1626678578843_H32_1080.webp",
+      "title": "CCTV2财经"
+    },
+    {
+      "address": "http://112.64.108.59:7788/673168256#.m3u8",
+      "img": "http://wapx.cmvideo.cn:8080/publish/poms/image/5501/083/631/202204010052_1626678428060_H32_1080.webp",
+      "title": "CCTV17农业农村"
+    },
+    {
+      "address": "http://112.64.108.59:7788/608807419#.m3u8",
+      "img": "http://wapx.cmvideo.cn:8080/publish/poms/image/2200/179/315/202204010055_1626831010992_H32_1080.webp",
+      "title": "CCTV4欧洲"
+    },
+    {
+      "address": "http://112.64.108.59:7788/608807416#.m3u8",
+      "img": "http://wapx.cmvideo.cn:8080/publish/poms/image/2200/179/344/202204010055_1626830746239_H32_1080.webp",
+      "title": "CCTV4美洲"
+    },
+    {
+      "address": "http://112.64.108.59:7788/884121956#.m3u8",
+      "img": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/022/002/202405081702_1715158648861_H32_1080.webp",
+      "title": "老故事"
+    },
+    {
+      "address": "http://112.64.108.59:7788/624878970#.m3u8",
+      "img": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/212/893/202405081702_1715158828498_H32_1080.webp",
+      "title": "发现之旅"
+    },
+    {
+      "address": "http://112.64.108.59:7788/708869532#.m3u8",
+      "img": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/019/355/202405081702_1715158115119_H32_1080.webp",
+      "title": "中学生"
+    },
+    {
+      "address": "https://0472.org/hls/cgtnx.m3u8",
+      "img": "https://tb.zbds.top/logo/CGTN西语.png",
+      "title": "CGTN西语"
+    },
+    {
+      "address": "https://0472.org/hls/cgtna.m3u8",
+      "img": "https://tb.zbds.top/logo/CGTN阿语.png",
+      "title": "CGTN阿语"
+    },
+    {
+      "address": "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8",
+      "img": "http://wapx.cmvideo.cn:8080/publish/poms/image/2202/208/864/202204010051_2202208864_H32_1080.webp",
+      "title": "CCTV13"
+    },
+    {
+      "address": "https://live.264788.xyz/channel/cctv17?streamid\u003df9c36f1e95b5b35eac89cc89583e7c0a\u0026livekey\u003d01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk#.m3u8",
+      "img": "http://wapx.cmvideo.cn:8080/publish/poms/image/5501/083/631/202204010052_1626678428060_H32_1080.webp",
+      "title": "CCTV17"
+    },
+    {
+      "address": "https://live.264788.xyz/channel/huaijiujuchang?streamid\u003d7e5d1abdddde08f588234f3f640f75ff\u0026livekey\u003d01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk#.m3u8",
+      "img": "https://www.xn--rgv465a.top/tvlogo/怀旧剧场.png",
+      "title": "CCTV怀旧剧场"
+    },
+    {
+      "address": "https://live.264788.xyz/channel/diyijuchang?streamid\u003de9b0fb1ca135a4aeae12944494883794\u0026livekey\u003d01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk#.m3u8",
+      "img": "https://www.xn--rgv465a.top/tvlogo/第一剧场.png",
+      "title": "CCTV第一剧场"
+    },
+    {
+      "address": "https://0472.org/hls/cgtn.m3u8",
+      "img": "https://tb.zbds.top/logo/CGTN.png",
+      "title": "CGTN"
+    },
+    {
+      "address": "http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8",
+      "img": "https://tb.zbds.top/logo/CGTN法语.png",
+      "title": "CGTN法语"
+    },
+    {
+      "address": "https://live.264788.xyz/channel/yangshiwenhuajingpin?streamid\u003dbc185d1ef1e528922e83efd845006277\u0026livekey\u003d01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk#.m3u8",
+      "img": "https://www.xn--rgv465a.top/tvlogo/文化精品.png",
+      "title": "CCTV文化精品"
+    },
+    {
+      "address": "https://live.264788.xyz/channel/bingqikeji?streamid\u003d530cb4e58bbc48b7fc26f5e0a2e47966\u0026livekey\u003d01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk#.m3u8",
+      "img": "https://www.xn--rgv465a.top/tvlogo/兵器科技.png",
+      "title": "兵器科技"
+    },
+    {
+      "address": "https://live.264788.xyz/channel/fengyunjuchang?streamid\u003d31e7b5b7032d25dd215a4069cdee1a48\u0026livekey\u003d01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk#.m3u8",
+      "img": "https://www.xn--rgv465a.top/tvlogo/风云剧场.png",
+      "title": "风云剧场"
+    },
+    {
+      "address": "http://112.64.108.59:7788/667987558#.m3u8",
+      "img": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/988/610/202204010054_1626677922732_H32_1080.webp",
+      "title": "CCTV11戏曲"
     }
   ]
 }
