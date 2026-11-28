@@ -1,0 +1,14 @@
+{
+  "zhubo": [
+    {
+      "address": "http://149.88.74.169:89/cctv/cntv.php?id=1",
+      "img": "http://tb.91kds.cn/tb/cctv.png",
+      "title": "CCTV1"
+    },
+    {
+      "address": "http://149.88.74.169:89/cctv/cntv.php?id=122",
+      "img": "http://tb.91kds.cn/tb/cctv.png",
+      "title": "钱江都市"
+    }
+  ]
+}
